@@ -1,0 +1,15 @@
+### Mailvetted
+
+Email verification, deliverability and email security tools, built at [mailvetted.com](https://mailvetted.com).
+
+**Open data** (free, CC BY 4.0, updated daily)
+
+- [disposable-email-mx](https://github.com/mailvetted/disposable-email-mx): mail servers of disposable email services; catches brand-new throwaway domains
+- [smtp-bounce-codes](https://github.com/mailvetted/smtp-bounce-codes): real provider bounce messages mapped to codes, with what to do
+- [email-service-dns-records](https://github.com/mailvetted/email-service-dns-records): SPF includes (with live lookup counts) and DKIM records of 60+ email services
+
+**Integrations**
+
+- [n8n-nodes-mailvetted](https://www.npmjs.com/package/n8n-nodes-mailvetted): verified n8n community node
+- [MCP server](https://mailvetted.com/mcp-server): email verification inside Claude, Cursor, VS Code and ChatGPT
+- [API docs](https://mailvetted.com/docs/api)
