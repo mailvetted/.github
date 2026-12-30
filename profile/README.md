@@ -14,8 +14,17 @@ Email verification, deliverability and email security tools, built at [mailvette
 - [mailvetted-node](https://github.com/mailvetted/mailvetted-node): Node.js 18+, TypeScript types included
 - [mailvetted-php](https://github.com/mailvetted/mailvetted-php): PHP 8.1+, `composer require mailvetted/mailvetted-php`
 - [mailvetted-go](https://github.com/mailvetted/mailvetted-go): `go get github.com/mailvetted/mailvetted-go`
+- [mailvetted-laravel](https://github.com/mailvetted/mailvetted-laravel): `'email' => ['required', 'mailvetted']` validation rule for Laravel 12 and 13
+
+**Offline libraries** (no API key, no network, MIT)
+
+- [email-typo](https://github.com/mailvetted/email-typo): "Did you mean jane@gmail.com?" for mistyped email domains, JavaScript and Python
+- [bounce-reason](https://github.com/mailvetted/bounce-reason): turns any SMTP bounce message into a code, hard/soft and what to do, JavaScript and Python
 
 **Integrations**
+
+- [mailvetted-wordpress](https://github.com/mailvetted/mailvetted-wordpress): WordPress plugin for registration, WooCommerce, Contact Form 7, WPForms, Gravity Forms and Elementor
+- [signup-email-guard](https://github.com/mailvetted/signup-email-guard): template for Cloudflare Workers, Supabase Auth hooks and Express
 
 - [email-dns-check](https://github.com/mailvetted/email-dns-check): GitHub Action that checks SPF (10-lookup limit), DKIM, DMARC and blocklists every day and opens an issue when something breaks
 - [n8n-nodes-mailvetted](https://www.npmjs.com/package/n8n-nodes-mailvetted): verified n8n community node
