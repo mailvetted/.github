@@ -17,6 +17,7 @@ Email verification, deliverability and email security tools, built at [mailvette
 
 **Integrations**
 
+- [email-dns-check](https://github.com/mailvetted/email-dns-check): GitHub Action that checks SPF (10-lookup limit), DKIM, DMARC and blocklists every day and opens an issue when something breaks
 - [n8n-nodes-mailvetted](https://www.npmjs.com/package/n8n-nodes-mailvetted): verified n8n community node
 - [MCP server](https://mailvetted.com/mcp-server): email verification inside Claude, Cursor, VS Code and ChatGPT
 - [API docs](https://mailvetted.com/docs/api)
