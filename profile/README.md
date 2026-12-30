@@ -8,6 +8,13 @@ Email verification, deliverability and email security tools, built at [mailvette
 - [smtp-bounce-codes](https://github.com/mailvetted/smtp-bounce-codes): real provider bounce messages mapped to codes, with what to do
 - [email-service-dns-records](https://github.com/mailvetted/email-service-dns-records): SPF includes (with live lookup counts) and DKIM records of 60+ email services
 
+**Official SDKs** (no dependencies, MIT)
+
+- [mailvetted-python](https://github.com/mailvetted/mailvetted-python): Python 3.8+
+- [mailvetted-node](https://github.com/mailvetted/mailvetted-node): Node.js 18+, TypeScript types included
+- [mailvetted-php](https://github.com/mailvetted/mailvetted-php): PHP 8.1+, `composer require mailvetted/mailvetted-php`
+- [mailvetted-go](https://github.com/mailvetted/mailvetted-go): `go get github.com/mailvetted/mailvetted-go`
+
 **Integrations**
 
 - [n8n-nodes-mailvetted](https://www.npmjs.com/package/n8n-nodes-mailvetted): verified n8n community node
